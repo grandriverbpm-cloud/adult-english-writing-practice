@@ -38,5 +38,5 @@ python3 -m http.server 8080
 - 1,200 題、六類各 200 題、120 關，600 個原創情境表達組各兩題（不是 600 種互不相同的文法規則）。同組兩題不在同一關；基礎 480／中階 480／進階 240。
 - 答題後可展開中文文法重點、例句及文法延伸閱讀。參考答案以標準答案及保守的同義、縮寫、區域用語變體為主；不保證涵蓋所有正確答案，未命中仍可自我核對。
 - 保留本機 V1 經驗值、解鎖關卡、答題統計及設定。V1 題庫保留於 questions-v1.json，舊錯題與到期複習仍可作答；V2 題號改為 V2-xxxx，不將舊題熟練度冒充為新題。首頁的掌握與已練習數據因此只統計 V2；V1 既有紀錄仍在原儲存資料。
-- 2026-12-20 查核原參考 YouTube：播放清單「常用英语口语训练」標題可核實，未取得影片字幕或完整教學內容；影片 dnYH02L-zJ8 無法讀取。因此新版題目全部標示為原創練習，未宣稱取自影片。Cambridge English Grammar Today 與 British Council LearnEnglish 為文法延伸閱讀，不是逐題來源。
+- 2026-12-20 查核原參考 YouTube：Kendra’s Language School 播放清單「常用英语口语训练」有 30 部影片，涵蓋短句、旅遊、對話、聽力與發音，首部影片未能播放，未取得逐句字幕。Lemon English 影片 dnYH02L-zJ8 說明欄提供作者公開教材（https://lemonenglish.co/course-2026-09-19/），查閱可見的第 1–166 項，中英對照內容涵蓋短句、日常狀態、請求、提醒、時間安排與比較。標註 20 個表達組與課程的相近教學主題及項次，旅遊類標註播放清單第四堂課的主題連結；不聲稱逐題取自影片，也沒有轉載完整教材。Cambridge English Grammar Today 與 British Council LearnEnglish 為文法延伸閱讀，不是逐題來源。
 - 可重現題庫：python3 content/build-bank.py。測試：node tests/bank.test.cjs && node tests/logic.test.cjs。結構驗證及編寫時語言檢查不等同獨立母語者逐題審核。公開發行前建議進一步獨立審校。

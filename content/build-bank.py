@@ -96,8 +96,38 @@ for cat in categories:
     ref='cambridge-requests' if tag=='request' else 'bc-grammar'
     questions.append(dict(id=f"V2-{len(questions)+1:04d}",category=cat['id'],categoryLabel=cat['label'],difficulty=diff,difficultyLabel=label,pattern=frame,grammarTopic=title,grammarCode=tag,promptZh=a,answerEn=b,acceptedAnswers=alternatives(b,tag),type='zh_to_en_free_text',grammarZh=note,sourceId=ref,contentOrigin='original'))
 assert len(questions)==1200 and len(frames)==600
-result={**legacy,'schemaVersion':'2.0.0','contentMethod':'600 個原創情境表達組，每組兩題，分散至不同關卡；表達組不是 600 種獨立文法規則。原影片僅保留為未能核實內容的歷史參考；題目並非影片字幕。','referenceVideos':legacy['referenceVideos'],'sourceAudit':{'playlist':'僅核實播放清單標題：常用英语口语训练，無法取得完整教學或字幕。','video':'原影片頁面無法讀取，無法核實內容。','questionOrigin':'original','checked':'2026-12-20'},'sources':{'cambridge-requests':{'title':'Cambridge English Grammar Today – Requests','url':'https://dictionary.cambridge.org/grammar/british-grammar/requests','role':'文法延伸閱讀；不是題目出處'},'bc-grammar':{'title':'British Council LearnEnglish – Grammar','url':'https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2','role':'文法延伸閱讀；不是題目出處'},'bc-intermediate':{'title':'British Council LearnEnglish – B1–B2 grammar','url':'https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2','role':'中進階文法延伸閱讀；不是題目出處'},'bc-speaking':{'title':'British Council LearnEnglish – Speaking','url':'https://learnenglish.britishcouncil.org/free-resources/speaking','role':'口說學習方向，不是題目出處'}},'gradingNotes':{**legacy['gradingNotes'],'practiceDesign':'同一關包含十個不同表達組；同組兩題分在該難度不同關卡。','quality':'題目與標準答案去重；成對內容由原創英文與中文撰寫。自動測試不等於獨立母語者逐題複核。'},'questions':questions}
+result={**legacy,'schemaVersion':'2.0.0','contentMethod':'600 個原創情境表達組，每組兩題，分散至不同關卡；表達組不是 600 種獨立文法規則。已查閱 Lemon English 公開課程中英對照的可見內容，並核實 Kendra 播放清單 30 部影片的主題；題目為原創，相關題目標示課程的共同表達主題，不是影片原句。','referenceVideos':legacy['referenceVideos'],'sourceAudit':{'playlist':'Kendra’s Language School：常用英语口语训练，頁面列出 30 部影片，包含基礎短句、旅遊度假、對話、慢速聽力、發音。首部影片未能播放，未核實逐句字幕。','video':'已從影片描述找到作者 Lemon English 公開中英課程 https://lemonenglish.co/course-2026-09-19/；查閱可見文稿第 1–166 項，歸納近期安排、提醒、幫忙、程度比較、日常狀態及友善回應。未全片逐秒核對。','questionOrigin':'original','checked':'2026-12-20'},'sources':{'cambridge-requests':{'title':'Cambridge English Grammar Today – Requests','url':'https://dictionary.cambridge.org/grammar/british-grammar/requests','role':'文法延伸閱讀；不是題目出處'},'bc-grammar':{'title':'British Council LearnEnglish – Grammar','url':'https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2','role':'文法延伸閱讀；不是題目出處'},'bc-intermediate':{'title':'British Council LearnEnglish – B1–B2 grammar','url':'https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2','role':'中進階文法延伸閱讀；不是題目出處'},'bc-speaking':{'title':'British Council LearnEnglish – Speaking','url':'https://learnenglish.britishcouncil.org/free-resources/speaking','role':'口說學習方向，不是題目出處'}},'gradingNotes':{**legacy['gradingNotes'],'practiceDesign':'同一關包含十個不同表達組；同組兩題分在該難度不同關卡。','quality':'題目與標準答案去重；成對內容由原創英文與中文撰寫。自動測試不等於獨立母語者逐題複核。'},'questions':questions}
+related={
+ 'daily-003':([72,98],'請他人維持物品／門窗狀態'),
+ 'daily-008':([10,36,86],'暫時放置物品'),
+ 'daily-011':([9,73],'表示很快回來的安排'),
+ 'daily-016':([64,160],'提醒對方記得做事情'),
+ 'daily-018':([111,150],'描述尚有剩餘時間或物品'),
+ 'daily-019':([122],'描述物品是否乾燥'),
+ 'daily-028':([102],'調整音量的請求'),
+ 'daily-031':([116],'暫時保留物品'),
+ 'daily-042':([51],'說明先前安排'),
+ 'daily-043':([123],'先完成手邊的事再安排下一步'),
+ 'daily-048':([14],'表示不需要很長時間'),
+ 'daily-064':([41,89],'說明自己剛好在附近'),
+ 'shopping-021':([151],'詢問或說明物品位置'),
+ 'shopping-022':([61],'尋找符合需求的物品'),
+ 'shopping-056':([58,82],'用比較表達產品差異'),
+ 'social-030':([128],'描述比之前更好的狀態'),
+ 'social-035':([51,63],'說明原有或近期安排'),
+ 'social-036':([121],'未理解時請對方再表達'),
+ 'social-048':([104,115],'用比較表達超過原先預期'),
+ 'work-008':([4],'主動表示接手處理某事'),
+}
+result['sources']['lemon-course']={'title':'Lemon English：200句順口日常英語（作者公開教材）','url':'https://lemonenglish.co/course-2026-09-19/','role':'實際查閱的課程內容，依共同表達主題關聯；非題目逐句來源'}
+result['sources']['kendra-playlist']={'title':'Kendra’s Language School：常用英语口语训练','url':legacy['referenceVideos'][0],'role':'已核實課程列表與主題；未核實個別字幕'}
+result['sources']['kendra-travel']={'title':'Kendra’s Language School：旅遊度假英語短句','url':'https://www.youtube.com/watch?v=4EvYGv29PTU','role':'已核實清單第4堂課主題；未取得字幕'}
 for q in questions:
+ if q['pattern'] in related:
+  numbers,theme=related[q['pattern']]
+  q['lessonReference']={'sourceId':'lemon-course','items':numbers,'theme':theme,'relation':'共同表達主題，原創題目並非字幕'}
+ elif q['category']=='travel':
+  q['lessonReference']={'sourceId':'kendra-travel','theme':'旅遊度假英語','relation':'僅課程主題相關，未核實字幕'}
  if q['sourceId']=='bc-grammar' and q['difficulty']!='basic':q['sourceId']='bc-intermediate'
 (root/'questions.json').write_text(json.dumps(result,ensure_ascii=False,separators=(',',':')))
 print('Built',len(questions),'questions;',len(frames),'expression families;',collections.Counter(x['difficulty'] for x in questions))

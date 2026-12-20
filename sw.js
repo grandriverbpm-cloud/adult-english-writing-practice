@@ -1,5 +1,5 @@
-const CACHE='phrasepath-v2';
-const FILES=['./','./index.html','./styles.css?v=2','./app.js?v=2','./questions.json?v=2','./questions-v1.json','./manifest.webmanifest','./icon.svg'];
+const CACHE='phrasepath-v2.0.1';
+const FILES=['./','./index.html','./styles.css?v=2','./app.js?v=2.0.1','./questions.json?v=2.0.1','./questions-v1.json','./manifest.webmanifest','./icon.svg'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('phrasepath-')&&key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',event=>{if(event.request.method!=='GET'||new URL(event.request.url).origin!==self.location.origin)return;
