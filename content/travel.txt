@@ -1,0 +1,100 @@
+我要[單程票/來回票]。|I'd like a [one-way/round-trip] ticket.|request
+[月台/登機門]在哪一層？|What floor is the [platform/gate] on?|question
+這班車在[機場/市中心]停嗎？|Does this train stop at the [airport/city center]?|question
+我的[行李/背包]不見了。|My [luggage/backpack] is missing.|adjective
+請把我載到[飯店/車站]。|Please take me to the [hotel/station].|imper
+我們有[兩件/三件]托運行李。|We have [two/three] bags to check in.|inf
+我可以[提早入住/延後退房]嗎？|Can I [check in early/check out late]?|request
+[車票/門票]可以用手機出示嗎？|Can I show the [train ticket/admission ticket] on my phone?|modal
+我們搭錯[車/電車]了。|We got on the wrong [bus/tram].|past
+這裡離[海灘/老城區]遠嗎？|Is it far from here to the [beach/old town]?|question
+[護照/房卡]需要隨身帶著。|Keep your [passport/room key] with you.|imper
+下一班車[五分鐘/十分鐘]後出發。|The next train leaves in [five/ten] minutes.|present
+[房間/電梯]太小，推車放不下。|The [room/elevator] is too small for the stroller.|enough
+我們需要一張[地圖/收據]。|We need a [map/receipt].|present
+我想坐[靠窗/靠走道]的位置。|I'd prefer [a window/an aisle] seat.|request
+[博物館/動物園]今天開到幾點？|What time does the [museum/zoo] close today?|question
+請在[下一個路口/橋邊]停車。|Pull over [at the next intersection/by the bridge], please.|imper
+我把[雨傘/外套]忘在車上了。|I left my [umbrella/coat] on the bus.|past
+[這兩個座位/這三個座位]有人坐嗎？|Are [these two seats/these three seats] taken?|passive
+[這張票/這張通行證]還有效嗎？|Is this [ticket/pass] still valid?|adjective
+我需要[轉車/轉機]嗎？|Do I need to [change trains/change planes]?|question
+我們要去[第一航廈/第二航廈]。|We're heading to [Terminal One/Terminal Two].|progress
+請問兒童有[折扣/免費門票]嗎？|Is there [a discount/free admission] for children?|there
+我們的[航班/列車]延誤了。|Our [flight/train] has been delayed.|passive
+我不想走[樓梯/陡坡]。|I'd rather not take the [stairs/steep path].|modal
+可以幫我叫[計程車/接駁車]嗎？|Could you arrange [a taxi/a shuttle] for me?|request
+我要在[下一站/終點站]下車。|I'm getting off at the [next stop/last stop].|progress
+這班公車每[十分鐘/二十分鐘]一班。|This bus runs every [ten/twenty] minutes.|present
+我沒帶[現金/零錢]。|I don't have any [cash/change] on me.|present
+有[行李寄放處/置物櫃]嗎？|Is there [a luggage storage area/a locker] available?|there
+我們預訂了[雙人房/家庭房]。|We booked a [double room/family room].|past
+可以[加一條毛巾/多給一個枕頭]嗎？|Could we have [an extra towel/another pillow]?|request
+[這張床/這個枕頭]太硬了。|This [bed/pillow] is too firm.|adjective
+我找不到[訂位確認信/電子機票]。|I can't find my [booking confirmation/e-ticket].|modal
+[導覽活動/旅遊團]幾點開始？|When does the [guided visit/tour] start?|question
+往[出口/售票處]直走。|Go straight to the [exit/ticket office].|imper
+我想買[一張日票/一張週票]。|I'm looking to buy a [day pass/weekly pass].|inf
+這是[禁止吸菸/禁止拍照]的區域。|[Smoking/Photography] isn't allowed here.|passive
+[公車站/計程車招呼站]就在轉角。|The [bus stop/taxi stand] is just around the corner.|present
+我們[三點/四點]以前要到。|We need to be there by [three/four].|modal
+這張票是否包含[回程/轉乘]？|Does this ticket include [the return journey/transfers]?|question
+我想知道[機場接駁車/第一班地鐵]多久會來。|I'd like to know when the [airport shuttle/first subway train] will arrive.|order
+如果錯過這班車，我們得等[一小時/半小時]。|If we miss this train, we'll have to wait [an hour/half an hour].|condition
+我們還有足夠時間去[退稅/托運行李]嗎？|Do we have time to [claim our tax refund/check our bags]?|question
+這間飯店離[地鐵站/火車站]步行不到十分鐘。|The hotel is less than a ten-minute walk from the [subway/train station].|compare
+我還沒決定[搭地鐵/叫車]。|I haven't decided whether to [take the subway/call a cab].|perfect
+我們想避免在[尖峰時段/週末]旅行。|We want to avoid traveling during [rush hour/the weekend].|gerund
+[手提行李/推車]能帶上飛機嗎？|Are we allowed to bring [carry-on luggage/the stroller] on board?|passive
+我訂房時選了[含早餐/免費取消]。|I chose [breakfast included/free cancellation] when I booked the room.|past
+[這條路/那座橋]因施工封閉。|[This road/That bridge] is closed due to construction.|passive
+除非[天氣轉好/罷工結束]，否則我們不會出發。|We won't leave unless [the weather improves/the strike ends].|condition
+我們被告知要到[二樓/三樓]辦理手續。|We were told to go to the [second/third] floor to complete the formalities.|reported
+[房門/行李箱]打不開，我可以請人來幫忙嗎？|I can't open the [room door/suitcase]; could someone help me?|request
+我以為[早餐/接駁服務]是免費的。|I thought [breakfast/the shuttle service] was free.|reported
+若要搭這班車，你需要先[預訂座位/驗票]。|To take this train, you'll need to [reserve a seat/validate your ticket] first.|purpose
+我們寧可住在[車站/機場]附近。|We'd rather stay near the [station/airport].|modal
+[車票/護照]在我妻子那裡。|My wife has the [tickets/passports].|present
+我想找一家可以[寄放行李/提供嬰兒床]的飯店。|I'm looking for a hotel that can [store luggage/provide a crib].|relative
+我們還沒收到[退款/確認信]。|We still haven't received the [refund/confirmation email].|perfect
+如果[房間/車廂]太熱，可以把冷氣調低嗎？|If the [room/train car] gets too warm, could you turn the temperature down?|condition
+實際的[登機門/月台]和票上的不一樣。|The actual [gate/platform] is different from the one on the ticket.|compare
+我已經在[這個車站/這個航廈]等了四十分鐘。|I've been waiting at this [station/terminal] for forty minutes.|perfect
+[這個包裹/這個行李箱]是否需要申報？|Does this [package/suitcase] need to be declared?|passive
+請問如何從這裡到[老城區/港口]最方便？|What's the easiest way to get to the [old town/harbor] from here?|compare
+我搞不清楚[哪一條線/哪個方向]才是對的。|I'm not sure which [line/direction] is the right one.|order
+[空調/暖氣]在我們入住後就一直沒正常運作。|The [air conditioning/heating] hasn't worked properly since we checked in.|perfect
+能換一間[安靜一點/大一點]的房間嗎？|Could we switch to a [quieter/larger] room?|request
+我想確認票價有沒有包含[稅金/行李費]。|I'd like to check whether the fare includes [taxes/baggage fees].|order
+[這個景點/那家店]比照片上看起來更漂亮。|[This attraction/That shop] looks nicer in person than in the photos.|compare
+我們因為[交通堵塞/施工]晚到了。|We arrived late because of [traffic/roadworks].|past
+行李越少，[轉車/轉機]就越容易。|The less luggage we have, the easier it is to [change trains/change planes].|compare
+[這條路線/這個行程]似乎比較適合帶小孩。|This [route/itinerary] seems more suitable for traveling with children.|adjective
+要是有[直達車/直飛航班]，就不用轉乘了。|If there were [a direct train/a nonstop flight], we wouldn't have to transfer.|condition
+[我太太/我兒子]在飛機上睡著了。|My [wife/son] fell asleep on the plane.|past
+我本來以為我們要在[下一站/這個航廈]轉乘。|I had assumed we were supposed to transfer at [the next stop/this terminal].|reported
+我們可以在[退房/離境]前先確認費用嗎？|Can we settle the charges before [checking out/leaving the country]?|request
+聽說[火車/地鐵]今天可能停駛。|I've heard the [trains/subway] may not be running today.|reported
+只要還來得及，我們就改搭[公車/火車]。|As long as there's enough time, we'll take the [bus/train] instead.|condition
+請把[行程/地址]傳給我，以免迷路。|Send me the [itinerary/address] so I don't get lost.|purpose
+我希望[行李/護照]沒有被落在飯店。|I hope my [luggage/passport] wasn't left at the hotel.|passive
+若不是[導航/路標]，我們可能會走錯路。|Without the [navigation app/signs], we might have gone the wrong way.|condition
+與其排隊買票，不如[網路訂票/使用自助售票機]。|Instead of lining up for tickets, let's [book online/use the ticket machine].|compare
+我不介意多付一點，只要[能直達/不用等太久]。|I don't mind paying a little more as long as [we can go directly/we don't have to wait too long].|condition
+我們應該預留時間，以防[海關排隊/交通延誤]。|We should allow extra time in case of [queues at customs/transport delays].|condition
+萬一[航班取消/列車停駛]，有哪些替代方案？|What alternatives are available in the event of [a flight cancellation/a train suspension]?|question
+我一到[車站/機場]才發現票弄丟了。|It wasn't until I got to the [station/airport] that I realized I'd lost my ticket.|order
+我們原本訂的是[含早餐的房間/可取消的房間]，但確認信上不是這樣。|We'd booked [a room with breakfast/a refundable room], but the confirmation says otherwise.|past
+如果早知道[會罷工/會下大雪]，我就會提早出發。|Had I known [there would be a strike/it would snow heavily], I'd have left earlier.|condition
+我希望飯店能協助處理[遺失行李/多收費用]的問題。|I'd appreciate the hotel's help in resolving the issue with [the missing luggage/the extra charge].|request
+這並不是我們[預約/付款]時被告知的內容。|This isn't what we were told when we [made the reservation/paid].|relative
+我們是不是應該考慮[延後退房/改訂住宿]以避免趕時間？|Should we consider [checking out later/rebooking our accommodation] to avoid rushing?|gerund
+[行李運送/機場接送]費用可能未包含在報價裡。|The cost of [luggage delivery/airport transfers] may not have been included in the quote.|passive
+只要不影響[登機/退稅]，我就願意多留一會兒。|I'm happy to stay a little longer provided it doesn't interfere with [boarding/claiming our tax refund].|condition
+能否解釋為何[房型/票價]與當初預訂不同？|Could you explain why the [room type/fare] differs from what we originally booked?|order
+我們已經安排好[接駁車/計程車]，所以沒有必要再訂。|We've already arranged [a shuttle/a taxi], so there's no need to book another one.|perfect
+[航班延誤/行李遺失]最重要的是保存相關證明。|In the event of [a flight delay/lost luggage], it's essential to keep the relevant documentation.|inf
+我比較在意能否[準時抵達/安全抵達]，而不是省幾塊錢。|I'm more concerned about arriving [on time/safely] than saving a few dollars.|compare
+即使[天氣好轉/交通恢復]，我們也可能趕不上原定行程。|Even if [the weather improves/transport services resume], we may not be able to stick to our original schedule.|condition
+[退稅/報到]手續完成後，我們就可以安心等候。|Once we've finished [claiming our tax refund/checking in for our flight], we can relax while we wait.|time
+我們打算在[海邊/市區]多住一晚。|We plan to spend one more night [by the sea/in the city].|inf

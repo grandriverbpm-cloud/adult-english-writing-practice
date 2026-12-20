@@ -1,0 +1,100 @@
+我們可以坐[外面/窗邊]嗎？|Could we sit [outside/by the window]?|request
+[菜單/酒單]可以給我看一下嗎？|May I see the [menu/wine list]?|request
+我對[花生/蝦子]過敏。|I'm allergic to [peanuts/shrimp].|adjective
+我不吃[豬肉/牛肉]。|I don't eat [pork/beef].|present
+我們還沒準備好[點餐/買單]。|We're not ready to [order/pay] yet.|inf
+[這道湯/這個醬]辣嗎？|Is this [soup/sauce] spicy?|question
+我要一杯[冰水/柳橙汁]。|I'll have a glass of [ice water/orange juice].|future
+請把[醬汁/沙拉醬]分開放。|Serve the [sauce/dressing] on the side, please.|imper
+[我的咖啡/我的茶]冷掉了。|My [coffee/tea] has gone cold.|perfect
+這是給[你/小孩]的。|This is for [you/the child].|present
+我們想再加點一份[薯條/白飯]。|We'd like another serving of [fries/rice].|request
+[牛排/羊排]我要五分熟。|I'd like my [steak/lamb chop] medium.|request
+[餐廳/廚房]幾點打烊？|What time does the [restaurant/kitchen] close?|question
+這道菜有[蛋/乳製品]嗎？|Does this dish contain [eggs/dairy]?|question
+這個[蛋糕/派]看起來很好吃。|That [cake/pie] looks delicious.|adjective
+我想要[內用/外帶]。|I'd like it [for here/to go].|request
+我們需要一張[兒童椅/加大的桌子]。|We need [a high chair/a larger table].|present
+[我的餐點/我的飲料]還沒來。|My [meal/drink] hasn't arrived yet.|perfect
+你可以幫我們[加水/清桌面]嗎？|Can you [refill our water/clear the table] for us?|request
+[服務費/稅金]包含在內嗎？|Is [the service charge/tax] included?|passive
+我想試試[當地的魚/招牌甜點]。|I'd love to try the [local fish/house dessert].|inf
+可以多給兩支[叉子/湯匙]嗎？|Could we get two more [forks/spoons]?|request
+這個[麵包/可頌]是今天做的嗎？|Was this [bread/croissant] made today?|passive
+我吃不完這份[義大利麵/披薩]。|I can't finish this [pasta/pizza].|modal
+[我的三明治/我的漢堡]不要洋蔥。|No onions on my [sandwich/burger], please.|imper
+[檸檬水/奶昔]可以不要加糖嗎？|Can I get the [lemonade/milkshake] without added sugar?|request
+我們有[六點/七點]的訂位。|We have a reservation for [six/seven].|present
+我可以用[信用卡/手機]付款嗎？|Can I pay by [card/phone]?|request
+[這份帳單/這張收據]是我們的嗎？|Is this [bill/receipt] ours?|question
+我要一份[小/大]的。|I'll take the [small/large] one.|future
+[麵條/飯]有點太鹹。|The [noodles/rice] [are/is] a little too salty.|adjective
+請不要[加冰/加奶油]。|Please don't add [ice/butter].|imper
+[這個桌子/那個座位]有人預訂嗎？|[Is this table/Is that seat] reserved?|passive
+有[素食/兒童]菜單嗎？|Do you have a [vegetarian/children's] menu?|question
+讓我們分著吃這份[甜點/開胃菜]。|Let's share this [dessert/appetizer].|imper
+我需要一個[紙袋/外帶盒]。|I need a [paper bag/takeout container].|present
+[湯/燉菜]聞起來很香。|The [soup/stew] smells wonderful.|adjective
+可以給我[一杯熱水/一些餐巾紙]嗎？|Could I have [a cup of hot water/some napkins]?|request
+我想把[紅酒/啤酒]換成氣泡水。|I'd like to swap the [red wine/beer] for sparkling water.|inf
+這[家店/間咖啡館]今天客滿。|The [restaurant/café] is full today.|adjective
+我還沒吃過用[海鮮/豆腐]做的這道菜。|I've never tried this dish made with [seafood/tofu].|perfect
+如果[太辣/太甜]，可以請廚師調整嗎？|If it's too [spicy/sweet], could the chef adjust it?|condition
+我想知道這道菜是怎麼[煮的/調味的]。|I'd like to know how this dish is [cooked/seasoned].|order
+[桌上/吧台]的水可以免費喝嗎？|Is the water [on the table/at the bar] free to drink?|inf
+這份[套餐/沙拉]比我想像的大。|This [set meal/salad] is bigger than I expected.|compare
+我們等[主菜/飲料]已經二十分鐘了。|We've been waiting for our [main courses/drinks] for twenty minutes.|perfect
+我以為這道菜會附[麵包/白飯]。|I thought this dish came with [bread/rice].|reported
+不要把[辣椒/香菜]放進去，因為我小孩不吃。|Leave out the [chili/cilantro] because my child won't eat it.|imper
+我比較喜歡[烤的/煮的]，而不是油炸的。|I prefer it [grilled/boiled] rather than fried.|compare
+我們的[漢堡/三明治]應該是不加起司的。|Our [burgers/sandwiches] were supposed to come without cheese.|past
+這道菜不是我[點的/付錢買的]。|This isn't the dish I [ordered/paid for].|relative
+如果份量太大，我們可以[分食/打包剩下的]。|If the portion is too big, we can [share it/take the leftovers home].|condition
+我盡量避免[油炸食物/含糖飲料]。|I try to avoid [fried food/sugary drinks].|inf
+我已經吃飽了，沒辦法再吃[甜點/麵包]。|I'm too full to have any more [dessert/bread].|enough
+[甜點/咖啡]是包含在套餐裡，還是另外收費？|Is [dessert/coffee] part of the set meal, or does it cost extra?|question
+請把[飲料/前菜]先送上來。|Could you bring the [drinks/appetizers] out first?|request
+我兒子不能吃[乳糖/麩質]。|My son can't tolerate [lactose/gluten].|adjective
+我們打算吃完[午餐/晚餐]再去逛街。|We're planning to go shopping after [lunch/dinner].|progress
+廚師說[魚/雞肉]今天賣完了。|The chef said they'd run out of [fish/chicken] today.|reported
+這道醬是用[番茄/蘑菇]做的。|This sauce is made with [tomatoes/mushrooms].|passive
+我們可以[分開結帳/一起結帳]嗎？|Would it be possible to [pay separately/pay together]?|request
+我正考慮要不要點[湯/甜點]。|I'm thinking about whether to order [soup/dessert].|order
+這份[牛排/魚排]沒有熟透。|This [steak/fish fillet] hasn't been cooked through.|passive
+[桌子/地板]有點髒，可以擦一下嗎？|The [table/floor] is a bit dirty; could you clean it?|request
+我想找一家有[戶外座位/兒童餐]的餐廳。|I'm looking for a restaurant with [outdoor seating/kids' meals].|relative
+不確定[這道菜/那碗湯]是否適合小孩。|I'm not sure if [this dish/that soup] is suitable for children.|order
+我不介意等，只要有[空桌子/安靜的座位]。|I don't mind waiting as long as there's [a free table/a quiet seat].|condition
+[紅茶/綠茶]泡太久會變苦。|[Black tea/Green tea] gets bitter if it's steeped too long.|condition
+我不記得有點過[這份沙拉/那杯飲料]。|I don't remember ordering [this salad/that drink].|gerund
+[麵包/薯條]可以再熱一下嗎？|Could the [bread/fries] be warmed up a little?|passive
+我們想坐遠離[廚房/出入口]的座位。|We'd like a table away from the [kitchen/entrance].|request
+我剛吃了點[零食/水果]，不是很餓。|I've just had some [snacks/fruit], so I'm not very hungry.|perfect
+我沒想到[甜點/湯]會這麼好吃。|I didn't expect the [dessert/soup] to taste so good.|past
+我們最好先確認[價格/份量]再點。|We'd better check the [price/portion size] before ordering.|modal
+這杯[咖啡/茶]喝起來比平常更苦。|This [coffee/tea] tastes more bitter than usual.|compare
+只要沒有[花生/奶製品]，其他都可以。|Anything is fine as long as it doesn't contain [peanuts/dairy].|condition
+餐點做好後，請[通知我/送到桌上]。|Once the food is ready, please [let me know/bring it to the table].|time
+我想把這份[湯/沙拉]換成別的。|I'd like something else instead of the [soup/salad].|compare
+我已經告知服務員[我們的過敏/我們的飲食限制]。|I've already told the server about our [allergies/dietary restrictions].|perfect
+請確認[牛排/魚]不要煮得太乾。|Make sure the [steak/fish] doesn't get too dry.|imper
+能否告訴我[這道菜/這款甜點]有哪些成分？|Could you tell me what ingredients are in [this dish/this dessert]?|order
+如果早知道[份量很大/價格這麼高]，我們就會少點一些。|If we'd known [the portions were huge/the prices were this high], we'd have ordered less.|condition
+我不想用[塑膠吸管/免洗餐具]，除非必要。|I'd rather not use [plastic straws/disposable cutlery] unless necessary.|condition
+[菜色/甜點]雖然簡單，但食材非常新鮮。|Simple as the [dishes/desserts] are, the ingredients are very fresh.|contrast
+我希望剛才有先問[價格/辣度]。|I wish I'd asked about the [price/spice level] first.|wish
+我想確定你們用的[油/醬汁]完全不含花生。|I'd like to make sure the [oil/sauce] you use is completely peanut-free.|relative
+既然[咖啡/甜點]已經賣完了，我們就結帳吧。|Since they have run out of [coffee/dessert], let's get the bill.|perfect
+[這一份/那一份]的價格看起來不符合菜單上的。|The price of [this one/that one] doesn't seem to match what's on the menu.|relative
+與其點兩份主菜，我們不如多點一份[沙拉/前菜]。|Rather than ordering two main courses, let's get an extra [salad/appetizer].|compare
+我想確認我們沒有被重複收取[服務費/飲料費]。|I'd like to make sure we haven't been charged twice for the [service/drinks].|passive
+[海鮮/牛肉]是不是現點現做的？|Is the [seafood/beef] cooked to order?|passive
+即使我們沒有訂位，是否還有機會在[外面/吧台]用餐？|Even without a reservation, is there any chance we could eat [outside/at the bar]?|contrast
+我吃了[第一口/第二口]才發現這不是我點的。|It wasn't until I took the [first/second] bite that I realized this wasn't my order.|order
+[這家餐廳/這間咖啡館]之所以受歡迎，是因為服務很親切。|What makes this [restaurant/café] popular is its friendly service.|order
+如果能提前處理[帳單/外帶訂單]，我們會很感激。|We'd appreciate it if you could prepare the [bill/takeout order] in advance.|request
+無論[點什麼/喝什麼]，都請先確認過敏原。|Whatever you [order/drink], please check the allergens first.|contrast
+我原本以為[麵包/小菜]是免費提供的。|I'd been under the impression that the [bread/side dishes] were complimentary.|reported
+這道菜的[香氣/口感]遠比我預料的好。|The [aroma/texture] of this dish is far better than I anticipated.|compare
+在決定[主菜/甜點]之前，能先問一下有哪些選擇嗎？|Before choosing our [main course/dessert], could we ask about the options?|time
+若有[不含乳製品/不含麩質]的替代品，我會優先選它。|If there's a [dairy-free/gluten-free] alternative, that's what I'll choose.|condition

@@ -1,0 +1,100 @@
+這[件襯衫/雙鞋]多少錢？|How much [is this shirt/are these shoes]?|question
+我只是[看看/逛逛]。|I'm just [looking/browsing].|progress
+有[大/小]一點的尺寸嗎？|Do you have a [larger/smaller] size?|question
+試衣間在[哪裡/幾樓]？|[Where are the fitting rooms/What floor are the fitting rooms on]?|question
+這[雙鞋/條褲子]太緊了。|[These shoes/These pants] are too tight.|adjective
+這雙鞋我穿[八號/九號]。|I wear a size [eight/nine] in these shoes.|present
+我想比較[兩個品牌/兩種型號]。|I'd like to compare these two [brands/models].|inf
+這個價格包含[運費/稅金]嗎？|Does this price include [shipping/tax]?|question
+[黑色/藍色]缺貨了。|The [black/blue] one is out of stock.|adjective
+我可以用[現金/銀行轉帳]付款嗎？|May I pay [in cash/by bank transfer]?|request
+[這件衣服/這條裙子]正在特價。|This [item of clothing/skirt] is on sale.|present
+我不需要[袋子/禮盒]。|I don't need a [bag/gift box].|present
+請給我一張[紙本收據/發票]。|Please give me a [printed receipt/tax invoice].|imper
+那件[外套/毛衣]很適合你。|That [jacket/sweater] looks great on you.|present
+這個是[展示品/全新品]嗎？|Is this [a display model/brand new]?|question
+我要退這個[充電器/耳機]。|I'd like to return [this charger/these headphones].|request
+[紅色/黃色]有現貨嗎？|Is the [red/yellow] one in stock?|question
+我忘了帶[會員卡/折價券]。|I forgot to bring my [membership card/coupon].|past
+這件商品有[一年/兩年]保固。|This item comes with a [one-year/two-year] warranty.|present
+請把[這兩件/這三件]一起包裝。|Please pack [these two/these three] items together.|imper
+哪裡有賣[尿布/電池]？|Where can I buy [diapers/batteries]?|question
+我想找[無香味/不含酒精]的產品。|I'm looking for a [fragrance-free/alcohol-free] product.|progress
+這個[箱子/背包]裝得下嗎？|Will it fit in this [box/backpack]?|future
+今天有[會員/學生]折扣嗎？|Is there a [member/student] discount today?|there
+[這一個/那一個]比較便宜。|[This one/That one] costs less.|compare
+我們需要[兩公升/一公升]牛奶。|We need [two liters/a liter] of milk.|present
+[水果/蔬菜]秤重後才計價。|The [fruit/vegetables] [is/are] sold by weight.|passive
+這個東西是[木頭/不鏽鋼]做的嗎？|Is this made of [wood/stainless steel]?|passive
+我多買一個是要[送朋友/送同事]。|I'm buying an extra one for [a friend/a coworker].|progress
+你們有[宅配/店取]服務嗎？|Do you offer [home delivery/in-store pickup]?|question
+我不想買[太重/太大的]。|I don't want anything too [heavy/large].|adjective
+我的[卡片/手機]付款失敗了。|My [card/mobile] payment didn't go through.|past
+[這個尺寸/這個款式]賣完了嗎？|Has this [size/style] sold out?|perfect
+請問[出口/收銀台]往哪走？|Which way is the [exit/checkout]?|question
+我還在考慮[顏色/款式]。|I'm still deciding on the [color/style].|progress
+我要[兩副/三副]手套。|I'll take [two/three] pairs of gloves.|future
+我想試用這[款手機/台筆電]。|I'd like to try out this [phone/laptop].|inf
+這個[商品/配件]可以單獨購買嗎？|Can this [item/accessory] be bought separately?|passive
+這裡的[價格/選擇]真不錯。|The [prices/selection] here [are/is] really good.|adjective
+我需要一個適合[旅行/上班]用的包。|I need a bag suitable for [travel/work].|adjective
+網路價格比[店內價格/原價]低。|The online price is lower than the [in-store price/original price].|compare
+我還沒收到[貨物/退款]。|I haven't received the [goods/refund] yet.|perfect
+[這件衣服/這個包]適合每天使用嗎？|Is this [item of clothing/bag] suitable for everyday use?|question
+可以看看有沒有[刮痕/污漬]嗎？|Could we check it for [scratches/stains]?|request
+我不確定能不能[換貨/退貨]。|I'm not sure whether I can [exchange it/return it].|order
+你們能幫我確認[庫存/出貨日期]嗎？|Could you confirm the [stock availability/shipping date] for me?|request
+我以為價格已包含[安裝/運送]費用。|I thought the price included [installation/delivery].|reported
+如果買兩個，[第二個/兩個]會比較便宜嗎？|If I buy two, [will the second one cost less/will I get a discount on both]?|condition
+我寧願買[耐用的/好維修的]，而不是最便宜的。|I'd rather buy something [durable/easy to repair] than the cheapest option.|compare
+[鞋子/外套]穿起來跟我預期的不一樣。|The [shoes/jacket] [feel/feels] different from what I expected when I put [them/it] on.|relative
+我正找一個能放[筆電/水壺]的袋子。|I'm looking for a bag that will hold my [laptop/water bottle].|relative
+這個[商品/配件]不符合網站描述。|This [product/accessory] doesn't match the description on the website.|present
+我剛發現[價格/尺寸]標錯了。|I've just noticed that the [price/size] is labeled incorrectly.|perfect
+請告訴我如何[申請退貨/查詢訂單]。|Please tell me how to [request a return/track my order].|inf
+我想在付款前確認[總額/配送地址]。|I'd like to confirm the [total/delivery address] before paying.|time
+有沒有比這款[輕/安靜]一點的型號？|Is there a model that's [lighter/quieter] than this one?|compare
+我需要更換[破掉的零件/有瑕疵的產品]。|I need to replace the [broken part/defective product].|inf
+我已經等這個包裹[一週/兩週]了。|I've been waiting for this package for [a week/two weeks].|perfect
+[這個品牌/那家公司]以品質好聞名。|[This brand/That company] is known for good quality.|passive
+這個[尺寸/顏色]不是我下單的。|This isn't the [size/color] I ordered.|relative
+要是有其他[付款方式/送貨方式]，請告訴我。|Let me know if there are any other [payment/delivery] options.|condition
+我們可以先[試穿/試用]再決定嗎？|Can we [try it on/try it out] before making up our minds?|request
+我不想花超過[一千元/兩千元]。|I don't want to spend more than [a thousand/two thousand] dollars.|compare
+我想買適合[雨天/冬天]使用的鞋子。|I'm looking for shoes designed for [rainy weather/winter].|relative
+如果[貨品有瑕疵/尺碼不合]，運費由誰負擔？|Who pays for shipping if [an item is defective/the size is wrong]?|condition
+我本來要買[黑色/白色]的。|I was going to buy the [black/white] one.|past
+如果[這台/那台]有保固，我就買它。|I'll take [this one/that one] if it's under warranty.|condition
+我從沒在[這個平台/這家商店]買過東西。|I've never bought anything from [this platform/this store].|perfect
+請確認我沒有被收取[兩次/額外]費用。|Please make sure I haven't been charged [twice/extra].|passive
+我不習慣[網路購物/自助結帳]。|I'm not used to [shopping online/using self-checkout].|gerund
+這個產品比那個少了[一項功能/一個配件]。|This product has one fewer [feature/accessory] than that one.|compare
+我要等到[下個月/打折時]才買。|I'll wait until [next month/it's on sale] to buy it.|time
+我還得確認它是否和我的[手機/電腦]相容。|I still need to check if it's compatible with my [phone/computer].|order
+[這家店/那個賣家]很快就回覆了。|[This shop/That seller] got back to me quickly.|past
+我想知道[拆封/使用]後還能不能退貨。|I'd like to know if I can return it after [opening/using] it.|order
+這筆付款顯示[處理中/已取消]。|The payment shows as [pending/canceled].|present
+[運費/安裝費]比我想的高。|The [shipping/installation] cost is higher than I thought.|compare
+有沒有[更長/更短]的電線可以選？|Are there any [longer/shorter] cables available?|there
+我訂的是[兩組/三組]，但只收到一組。|I ordered [two/three] sets, but only one arrived.|contrast
+請保留原本的[包裝/標籤]以便退貨。|Keep the original [packaging/labels] in case you need to return it.|purpose
+我希望能在[出貨/付款]前看到更詳細的產品規格。|I'd appreciate seeing detailed specifications before [it ships/I pay].|request
+要是早知道[免運有條件/折扣有限制]，我就不會下單。|If I'd known [free shipping had conditions/the discount was restricted], I wouldn't have placed the order.|condition
+我之所以選[較大的/較小的]，是因為空間需求。|The reason I chose the [larger/smaller] one was the space requirement.|order
+[價格/品質]並不是我唯一考慮的因素。|[Price/Quality] isn't the only factor I'm taking into account.|relative
+與其依賴[評論/廣告]，我更想實際試用。|Rather than relying on [reviews/advertising], I'd prefer to try it myself.|compare
+如果賣家無法在[週五/週一]前出貨，我希望取消。|If the seller can't ship it by [Friday/Monday], I'd like to cancel.|condition
+我希望當初沒有[忽略尺寸表/丟掉收據]。|I wish I hadn't [ignored the size chart/thrown away the receipt].|wish
+直到拆開[箱子/包裹]，我才發現有瑕疵。|It wasn't until I opened the [box/package] that I noticed the defect.|order
+只要在[七天/十四天]內退回就可以退款嗎？|Am I eligible for a refund provided I return it within [seven/fourteen] days?|condition
+即使[有折扣/免運費]，這也超出我的預算。|Even with [a discount/free shipping], it's beyond my budget.|contrast
+我們能否在確認[型號/數量]前先保留這個報價？|Could we hold this quote until we've confirmed the [model/quantity]?|request
+我想了解[保固/退貨]條款實際涵蓋哪些情況。|I'd like to understand what situations the [warranty/return policy] actually covers.|order
+我不是想[要求折扣/取消訂單]，只是想確認資訊。|I'm not trying to [ask for a discount/cancel the order]; I just want to clarify the information.|contrast
+[付款完成/訂單確認]並不代表已經出貨。|[Completing payment/Confirming an order] doesn't mean the item has been shipped.|gerund
+這是我買過[最耐用/最輕便]的背包。|This is the [most durable/lightest] backpack I've ever bought.|compare
+如果無法[退貨/換貨]，可以提供其他解決方案嗎？|If a [return/replacement] isn't possible, could you offer another solution?|condition
+我收到的版本和[圖片/規格表]不一致。|The version I received doesn't match the [picture/specification sheet].|relative
+要不是[你提醒我/我看了評論]，我可能會買錯。|If [you hadn't reminded me/I hadn't read the reviews], I might have bought the wrong one.|condition
+我希望這個問題能在[信用卡結帳日/退貨期限]之前處理好。|I hope this can be resolved before the [credit card billing date/return deadline].|passive
+我想先看看[實物/樣品]，再決定是否下單。|I'd like to see [the actual product/a sample] before deciding whether to order.|time

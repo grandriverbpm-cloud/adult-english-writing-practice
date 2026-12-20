@@ -1,0 +1,100 @@
+[會議/訓練]九點開始。|The [meeting/training session] starts at nine.|present
+請把[報價單/發票]寄給我。|Please send me the [quotation/invoice].|imper
+我正在核對[數量/金額]。|I'm checking the [quantity/amount].|progress
+[印表機/電腦]又壞了。|The [printer/computer] has broken down again.|perfect
+[這批貨/這份文件]準備好了嗎？|Is this [shipment/document] ready?|question
+我有一個[問題/建議]。|I have a [question/suggestion].|present
+[星期一/星期二]你有空嗎？|Are you free on [Monday/Tuesday]?|question
+這件事我來[處理/追蹤]。|I'll [handle/follow up on] this.|future
+我需要你的[簽名/批准]。|I need your [signature/approval].|present
+先[暫停作業/停止出貨]。|[Pause operations/Stop shipping] for now.|imper
+目前我們缺[人手/材料]。|We're short of [staff/materials] at the moment.|adjective
+[這張表/這份清單]需要更新。|This [form/list] needs updating.|gerund
+[客戶/供應商]剛來過。|The [customer/supplier] has just been here.|perfect
+我的[工作手機/筆電]沒電了。|My [work phone/laptop] is out of power.|adjective
+可以給我[一份副本/一個範例]嗎？|Could you give me [a copy/an example]?|request
+我得先[回覆郵件/接電話]。|I have to [reply to an email/take a call] first.|modal
+請記下[日期/車牌號碼]。|Write down the [date/license plate number], please.|imper
+今天[設備/網路]運作正常。|The [equipment/network] is working normally today.|progress
+這份訂單是[急件/一般件]。|This is [an urgent/a routine] order.|present
+我們可以[提早開始/晚點結束]嗎？|Can we [start earlier/finish later]?|request
+[倉庫/辦公室]在哪棟大樓？|Which building is the [warehouse/office] in?|question
+我找不到[合約/會議記錄]。|I can't find the [contract/meeting minutes].|modal
+[這個檔案/這份報告]太大了。|This [file/report] is too large.|adjective
+我已經[打卡/下班]了。|I've already [clocked in/finished work].|perfect
+請幫我[確認/更正]這筆金額。|Please [verify/correct] this amount.|imper
+[貨車/維修師傅]快到了。|The [truck/repair technician] is almost here.|present
+我們要多訂[螺絲/鋼材]。|We need to order more [bolts/steel].|inf
+明天我會[請假/遠端工作]。|I'll [take the day off/work remotely] tomorrow.|future
+你收到我的[簡訊/電子郵件]了嗎？|Did you get my [text/email]?|past
+[這項工作/這個任務]由誰負責？|Who's responsible for this [job/task]?|question
+這份文件要[列印/掃描]嗎？|Does this document need to be [printed/scanned]?|passive
+請不要[修改/刪除]原始檔案。|Please don't [edit/delete] the original file.|imper
+[總經理/部門主管]正在開會。|The [general manager/department head] is in a meeting.|present
+[這個問題/這個流程]很重要。|This [issue/process] is important.|adjective
+我想先了解[細節/成本]。|I'd like to understand the [details/costs] first.|inf
+我們在等[客戶回覆/主管核准]。|We're waiting for [the customer's reply/management approval].|progress
+[付款/出貨]預計下週進行。|[Payment/Shipment] is scheduled for next week.|passive
+有沒有[空的會議室/可用的電腦]？|Is there [an empty meeting room/a computer available]?|there
+我必須在[中午/下午五點]前完成。|I must finish by [noon/five this afternoon].|modal
+我負責[採購/財務]。|I'm in charge of [purchasing/finance].|adjective
+[這批鋼材/這組零件]比預期晚到。|This [batch of steel/set of parts] arrived later than expected.|compare
+我已經提醒同事要[確認數量/補上簽名]。|I've reminded my colleague to [check the quantity/add the signature].|perfect
+[發票/收據]收到後請通知會計。|Let accounting know once you receive the [invoice/receipt].|time
+如果有任何[異常/延誤]，請立即通知我。|Let me know immediately if there's any [irregularity/delay].|condition
+我想確認是否已安排[貨車/維修]。|I'd like to check whether [a truck/maintenance] has been arranged.|order
+我們應該重新檢討[流程/報價]。|We should take another look at the [procedure/quotation].|modal
+這份報告需要在[週五/月底]前交出去。|This report must be submitted by [Friday/the end of the month].|passive
+我不確定[這筆費用/這項損失]該怎麼登記。|I'm not sure how to record this [expense/loss].|inf
+我們正在考慮[新增人員/更換設備]。|We're considering [hiring more staff/replacing the equipment].|gerund
+[原物料/運輸]成本最近上升了。|The cost of [raw materials/transportation] has gone up recently.|perfect
+請提供[完整規格/詳細報價]，方便我們評估。|Please provide [full specifications/a detailed quotation] for our review.|purpose
+我以為[這張發票/這份文件]昨天已經寄出。|I thought this [invoice/document] had been sent yesterday.|reported
+[這個型號/這個產品]不符合我們的需求。|This [model/product] doesn't meet our requirements.|present
+我建議先[盤點庫存/確認需求]再下單。|I suggest [checking inventory/confirming our requirements] before ordering.|gerund
+我們還差[十件/五件]才能完成訂單。|We're still [ten/five] units short of completing the order.|adjective
+[工廠/倉庫]出入口必須保持暢通。|The entrances and exits to the [factory/warehouse] must be kept clear.|passive
+你可以把[交貨日期/付款條件]再說明一下嗎？|Could you clarify the [delivery date/payment terms]?|request
+我剛收到[修正後的報價/更新後的排程]。|I've just received the revised [quotation/schedule].|perfect
+因為[人手不足/設備故障]，今天作業比較慢。|Operations are slower today due to [a staff shortage/equipment failure].|present
+[這份清單/這張表]是用來追蹤進度的。|This [list/form] is used to track progress.|passive
+我們希望盡量減少[浪費/等待時間]。|We're trying to minimize [waste/waiting time].|progress
+我想先把[現金流/應收帳款]整理清楚。|I'd like to get the [cash flow/accounts receivable] sorted out first.|passive
+請問[付款/出貨]是否可以提前安排？|Would it be possible to arrange [payment/shipping] earlier?|request
+[這位同事/那位師傅]已經在這裡工作三年了。|[This colleague/That technician] has been working here for three years.|perfect
+等我們確認[數量/規格]後再回覆供應商。|Let's reply to the supplier after we've confirmed the [quantity/specifications].|time
+我寧可先[修理舊設備/試用新設備]再決定。|I'd rather [repair the old equipment/try the new equipment] before deciding.|compare
+請勿在未經批准的情況下[加班/更改排程]。|Do not [work overtime/change the schedule] without approval.|imper
+我不知道為什麼[貨物/文件]還沒有送到。|I don't know why the [goods/documents] haven't arrived yet.|order
+這次會議主要是討論[效率/安全]問題。|The meeting is mainly about [efficiency/safety].|present
+[這張表/這份文件]上的數字需要再確認。|The figures on this [form/document] need double-checking.|gerund
+如果[客戶同意/主管核准]，我們就進行下一步。|We'll move forward if [the customer agrees/management approves].|condition
+我有意了解[其他供應商/替代方案]。|I'm interested in exploring [other suppliers/alternative options].|gerund
+[這套系統/這台設備]比舊的更好操作。|This [system/piece of equipment] is easier to operate than the old one.|compare
+我本來預計今天[付款/完成對帳]。|I was expecting to [make the payment/finish the reconciliation] today.|past
+工作越繁忙，就越要重視[品質/溝通]。|The busier we get, the more important [quality/communication] becomes.|compare
+請讓[供應商/客戶]知道我們的最新安排。|Keep the [supplier/customer] informed of our latest arrangements.|imper
+我們還在等[樣品/檢驗結果]，所以不能確認。|We're still waiting for [samples/the test results], so we can't confirm yet.|progress
+我不想在沒有[合約/報價單]的情況下進行交易。|I don't want to proceed with the transaction without [a contract/a quotation].|inf
+[這批材料/這組設備]的品質已經確認。|The quality of this [batch of materials/set of equipment] has been verified.|passive
+他說他會負責[聯絡客戶/通知現場]。|He said he'd be responsible for [contacting the customer/notifying the site team].|reported
+要不是我們提前確認[規格/數量]，可能會出錯。|Had we not confirmed the [specifications/quantity] in advance, something might have gone wrong.|condition
+我希望能在[月底/報價到期前]收到正式答覆。|I'd appreciate a formal response by [the end of the month/the quote expiration date].|request
+與其急著[下單/出貨]，不如先確認細節。|Rather than rushing to [place the order/ship the goods], let's confirm the details first.|compare
+我們不應因為[成本/交期]就犧牲品質。|We shouldn't compromise quality for the sake of [cost/delivery time].|modal
+若沒有[主管核准/完整文件]，我們不能繼續處理。|We cannot proceed without [management approval/complete documentation].|condition
+[交貨/付款]是否能如期完成，仍有待確認。|Whether [delivery/payment] can be completed on schedule remains to be seen.|order
+我之所以要求[簽名/照片]，是為了日後能追溯。|The reason I'm asking for [a signature/a photo] is to ensure traceability later.|order
+問題並非[人力不足/材料短缺]，而是流程不清楚。|The issue isn't [a lack of staff/a shortage of materials] but an unclear process.|contrast
+我們願意配合，只要[雙方先確認條件/價格不再變動]。|We're willing to cooperate provided [both sides confirm the terms first/the price stays the same].|condition
+如果早點發現[錯誤/損壞]，就可以避免額外費用。|If the [error/damage] had been discovered sooner, the extra costs could have been avoided.|condition
+即使[出貨很急/工作很多]，也不能省略檢查。|Even when [shipping is urgent/we have a heavy workload], checks must not be skipped.|contrast
+我原本以為[這筆款項/這張發票]已經處理完畢。|I'd been under the impression that this [payment/invoice] had already been processed.|reported
+我們需要了解造成[差異/延誤]的真正原因。|We need to get to the bottom of the [discrepancy/delay].|inf
+不論[訂單多大/交期多緊]，都應遵循標準流程。|No matter how [large the order is/tight the deadline is], the standard procedure should be followed.|contrast
+如果能先提供[測試結果/維修紀錄]，我們就能評估是否可行。|Having the [test results/maintenance records] first would help us assess feasibility.|gerund
+我比較在意[長期成本/維修便利性]，而不是初始價格。|I'm more concerned with [long-term costs/ease of maintenance] than the initial price.|compare
+請確保所有[變更/付款]都有書面紀錄。|Make sure all [changes/payments] are documented in writing.|passive
+我希望你們能解釋為何[報價/規格]與之前不一致。|I'd like you to explain why the [quotation differs/specifications differ] from the previous version.|order
+只有在確認[安全無虞/資料正確]後，我們才會繼續。|Only after confirming that [it's safe/the data is correct] will we proceed.|order
+[這項改善/這個決定]是否有效，必須透過實際結果來判斷。|Whether this [improvement/decision] is effective must be judged by actual results.|passive

@@ -27,3 +27,12 @@ h1,h2,h3,p{margin:0}h1{font-size:clamp(20px,5vw,26px);letter-spacing:-.025em;lin
 .app.keyboard .main{padding:7px 12px;gap:6px}.app.keyboard .topbar{min-height:39px;padding:4px 12px}.app.keyboard .brand-mark{width:24px;height:24px;font-size:14px}.app.keyboard .brand{font-size:13px}.app.keyboard .top-level{font-size:10px}.app.keyboard .top-level strong{font-size:11px}.app.keyboard .practice-main{gap:6px;justify-content:center}.app.keyboard .question-card{padding:8px 10px;gap:5px}.app.keyboard .question-text{font-size:17px;line-height:1.25}.app.keyboard .answer{min-height:48px;max-height:60px;padding:7px 9px;font-size:16px}.app.keyboard .practice-meta{font-size:11px}.app.keyboard .practice-top{gap:4px}.app.keyboard .practice-actions button{min-height:37px;font-size:12px;padding:7px}.app.keyboard .practice-footer{display:none}.app.keyboard .hint-text{padding:4px 7px;font-size:11px}
 @media(max-height:420px){.app:not(.keyboard) .main{padding:8px;gap:6px}.topbar{min-height:44px;padding:6px 10px}.brand-mark{width:26px;height:26px}.hero-title{font-size:15px}.hero{padding:7px 10px;gap:5px}.hero strong{font-size:21px}.category-card .caption{display:none}.category-card strong{font-size:12px}.category-icon{width:22px;height:22px;font-size:15px}.category-card{padding:5px 7px}.question-text{font-size:16px}.label-line{font-size:10px}.feedback-answer{font-size:16px}.feedback-alt{font-size:11px}.feedback-original{display:none}.stage-summary{display:none}.stage-grid{gap:4px}.stage{font-size:12px;gap:1px}.stage small{font-size:9px}.stage-head h1{font-size:17px}.nav-icon{font-size:16px}.nav-btn{font-size:10px}.setting-row{font-size:11px}.setting-card{gap:5px}.setting-tabs{padding:2px}.setting-tab{padding:5px}.volume-line{font-size:10px}.progress-item{padding:4px 6px}.summary-medal{height:40px;width:40px;font-size:24px}.summary{gap:7px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+
+.version{font-size:10px;color:var(--muted);font-weight:500}
+.grammar-panel{border-top:1px solid var(--line);padding-top:6px;font-size:13px;line-height:1.5;overflow-wrap:anywhere}
+.grammar-panel summary{cursor:pointer;font-weight:700;color:var(--deep)}
+.grammar-panel p{margin:6px 0}.grammar-panel a{display:block;color:#16634d;font-size:12px;margin:5px 0}.grammar-panel .micro{margin-top:5px}
+.compact-feedback .practice-main{overflow-y:auto;min-height:0}
+.compact-feedback .practice-main>*{flex-shrink:0}
+.feedback-actions{flex-shrink:0}
